@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho | TechZone</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container cabecalho">
+            <h1>Tech<span>Zone</span></h1>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="Produtos.html">Produtos</a></li>
+                    <li><a href="Serviços.html">Serviços</a></li>
+                    <li><a href="Carrinho.html" class="ativo">🛒 Carrinho</a></li>
+                    <li><a href="Contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="banner">
+            <h2>🛒 Meu Carrinho</h2>
+            <p>Confira os produtos que você escolheu.</p>
+        </section>
+
+        <section class="conteudo">
+            <div class="container">
+
+                <div class="carrinho-box">
+
+                    <h3>Seus produtos</h3>
+
+                    <div id="lista-carrinho"></div>
+
+                    <div id="resumo" class="resumo">
+
+                        <p id="subtotal"></p>
+
+                        <p class="total" id="total"></p>
+
+                        <div class="botoes">
+
+                            <button
+                                type="button"
+                                class="botao botao-secundario"
+                                data-acao="limpar">
+                                Limpar carrinho
+                            </button>
+
+                            <a href="Produtos.html"
+                               class="botao botao-secundario">
+                                Continuar comprando
+                            </a>
+
+                            <button
+                                type="button"
+                                class="botao"
+                                data-acao="finalizar">
+                                Finalizar pedido
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <div id="confirmacao-pedido"
+                         class="confirmacao-pedido"
+                         hidden>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TechZone. Todos os direitos reservados.</p>
+        <p>Tecnologia, qualidade e praticidade para você.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

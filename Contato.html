@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | TechZone</title>
+
+    <!-- CSS EXTERNO -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container cabecalho">
+            <h1>Tech<span>Zone</span></h1>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="Produtos.html">Produtos</a></li>
+                    <li><a href="Serviços.html">Serviços</a></li>
+                    <li><a href="Carrinho.html">🛒 Carrinho</a></li>
+                    <li><a href="Contato.html" class="ativo">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="banner">
+        <h2>Entre em contato conosco!</h2>
+        <p>Estamos prontos para atender você.</p>
+    </section>
+
+    <main class="container secao">
+
+        <div class="contato-area">
+
+            <section class="informacoes">
+
+                <h3>Fale com a TechZone</h3>
+
+                <p>
+                    💬 Tem alguma dúvida sobre nossos produtos?
+                    Entre em contato com nossa equipe.
+                </p>
+
+                <p>
+                    📧 <strong>E-mail:</strong><br>
+                    <a href="mailto:contato@techzone.com.br">
+                        contato@techzone.com.br
+                    </a>
+                </p>
+
+                <p>
+                    🛒 <strong>Atendimento:</strong><br>
+                    Informações sobre produtos, pedidos e suporte.
+                </p>
+
+                <p>
+                    🕒 <strong>Horário:</strong><br>
+                    Segunda a sexta, das 08h às 18h.
+                </p>
+
+            </section>
+
+            <section class="formulario">
+
+                <h3>Envie sua mensagem</h3>
+
+                <form id="formContato"
+                      action="mailto:contato@techzone.com.br"
+                      method="post"
+                      enctype="text/plain">
+
+                    <div class="campo">
+                        <label for="nome">Nome completo</label>
+                        <input
+                            type="text"
+                            id="nome"
+                            name="Nome"
+                            placeholder="Digite seu nome"
+                            required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">Seu e-mail</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="Email"
+                            placeholder="exemplo@email.com"
+                            required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="assunto">Assunto</label>
+                        <select id="assunto" name="Assunto" required>
+                            <option value="">Selecione um assunto</option>
+                            <option value="Dúvidas sobre produtos">
+                                Dúvidas sobre produtos
+                            </option>
+                            <option value="Informações sobre pedidos">
+                                Informações sobre pedidos
+                            </option>
+                            <option value="Garantia e suporte">
+                                Garantia e suporte
+                            </option>
+                            <option value="Outros assuntos">
+                                Outros assuntos
+                            </option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="mensagem">Sua mensagem</label>
+                        <textarea
+                            id="mensagem"
+                            name="Mensagem"
+                            placeholder="Digite sua mensagem aqui..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="botao">
+                        Enviar mensagem
+                    </button>
+
+                </form>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TechZone. Todos os direitos reservados.</p>
+        <p>Tecnologia, qualidade e praticidade para você.</p>
+    </footer>
+
+    <!-- JAVASCRIPT EXTERNO -->
+    <script src="script.js"></script>
+
+</body>
+</html>
